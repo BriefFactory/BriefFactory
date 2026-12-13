@@ -43,9 +43,8 @@ The project notes describe the measured workloads and the limits of each result.
 - [Cloudbreak](https://github.com/BriefFactory/cloudbreak-aim): an offline aim/reaction game with a separate leaderboard display.
 - [Lumen Pinball](https://github.com/BriefFactory/pinball): a static browser game with keyboard/touch controls and synthesized sound.
 - [Sealed Calls](https://github.com/BriefFactory/sealed-calls), [Questboard](https://github.com/BriefFactory/questboard) and [Pixel Commons](https://github.com/BriefFactory/pixel-commons): forecasting, escrow and shared-state applications on the Gno testnet.
-- [Anti-slop](https://github.com/BriefFactory/anti-slop): adapted review rules and a Python checker, with upstream attribution.
 
-Work was developed with AI assistance. Research simulations, cloud labs and
+Research simulations, cloud labs and
 testnet applications are identified in their repositories. They do not imply
 verified trading income, production scale or independent security audits.
 
