@@ -1,0 +1,23 @@
+{
+  "name": "auto-site-compiler",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "check": "node --max-old-space-size=256 --require ./scripts/offline-check.cjs scripts/check.cjs",
+    "demo": "node --max-old-space-size=256 --require ./scripts/offline-check.cjs scripts/demo.cjs"
+  },
+  "dependencies": {
+    "@awb/schemas": "*",
+    "@awb/templates": "*"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

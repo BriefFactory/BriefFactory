@@ -1,0 +1,17 @@
+{
+  "name": "@awb/schemas",
+  "private": true,
+  "version": "0.1.0",
+  "exports": {
+    ".": "./src/index.ts",
+    "./seed": "./src/seed.ts",
+    "./evidence": "./src/evidence.ts",
+    "./media": "./src/media.ts",
+    "./recipe": "./src/recipe.ts",
+    "./compiled-site": "./src/compiled-site.ts",
+    "./compiler": "./src/compiler.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  }
+}
