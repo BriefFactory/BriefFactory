@@ -28,6 +28,13 @@ The project notes describe the measured workloads and the limits of each result.
 
 [Fair Price Research](https://github.com/BriefFactory/fair-price-research) contains an offline bar/strategy/accounting core with synthetic tests. [Solana history tools](https://github.com/BriefFactory/solana-history-tools) extracts checkpointed collection utilities from the private PumpSwap study; it does not contain trading rules or a profitable strategy.
 
+## Sports and operations
+
+- [College Basketball Desk](https://github.com/BriefFactory/college-basketball-desk): native game-line research UI, paper/mock receipts and synthetic verification.
+- [NBA Research Core](https://github.com/BriefFactory/nba-research-core): four offline modules for market matching, quote eligibility and binary book depth; the private desktop app and trained models are excluded.
+- [College Football Elo](https://github.com/BriefFactory/college-football-elo): portable probability/update functions and a chronological synthetic CSV example; not the private production service.
+- [Master Control Center](https://github.com/BriefFactory/master-control-center): an Electron research-operations desk with a synthetic offline example and a disabled live bridge.
+
 ## Applications
 
 - [Brief Factory for Atlassian](https://github.com/BriefFactory/brief-factory-codegeist): source-backed briefing tools for Forge, Jira, Confluence and Rovo.
