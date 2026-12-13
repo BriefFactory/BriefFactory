@@ -48,3 +48,7 @@ The project notes describe the measured workloads and the limits of each result.
 Work was developed with AI assistance. Research simulations, cloud labs and
 testnet applications are identified in their repositories. They do not imply
 verified trading income, production scale or independent security audits.
+
+## Reviewed source packages
+
+[Kalshi export observer](projects/kalshi-research) contains three read-only adapters and synthetic checks for local JSON status exports. It excludes the private strategy runners, desktop renderer and account connections. The package keeps its own licensing notice.
