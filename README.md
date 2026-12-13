@@ -60,3 +60,5 @@ verified trading income, production scale or independent security audits.
 [Child-safety policy simulation](projects/child-safety-simulation) is an older-project offline extract for consent/timing rules, malformed credential handling and bounded PDF generation. It does not monitor children, detect emergencies or send messages; the private service is excluded. It is outside the recent-project résumé.
 
 [Kalshi comparison display](projects/kalshi-perp-display) adds display normalization and checks for malformed nested candle/margin inputs. Its scope is display and input validation; the included research functions have no strategy, payoff, ledger, replay or GUI qualification.
+
+[Kalshi token-bucket helper](projects/kalshi-rate-limit) adapts a rate limiter with finite-input and impossible-request guards, checked with a fake clock. The original MIT metadata and declared author are retained. Concurrency, fairness and live API adoption are not qualified by this check.
