@@ -52,3 +52,5 @@ verified trading income, production scale or independent security audits.
 ## Reviewed source packages
 
 [Kalshi export observer](projects/kalshi-research) contains three read-only adapters and synthetic checks for local JSON status exports. It excludes the private strategy runners, desktop renderer and account connections. The package keeps its own licensing notice.
+
+[NFL forecast research source](projects/nfl-research-source) includes forecasting/evaluation libraries and presentation source with30focused offline checks. Operational launchers are disabled; private datasets, fitted models, credentials and runtime records are excluded. This source export is separate from a fresh operational forecast or app delivery.

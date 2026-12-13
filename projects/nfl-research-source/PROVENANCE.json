@@ -1,0 +1,2197 @@
+{
+  "source": "Canonical working-file snapshot; individual source hashes identify bytes including uncommitted work",
+  "original_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+  "prepared_head": "088053b4e364b4e9a0626382c5b9dfd270f95980",
+  "method": "Per-file content/AST structural review plus manual critical-boundary review. Fresh-unpack synthetic check PASS with symlink checks skipped; optional operational workflows untested.",
+  "source_files": [
+    {
+      "path": "requirements-gui.txt",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3438206ff88933357329583aaa1851d6ea165247567bab2e052f3da266b9fd3e",
+      "prepared_sha256": "3438206ff88933357329583aaa1851d6ea165247567bab2e052f3da266b9fd3e",
+      "export_sha256": "3438206ff88933357329583aaa1851d6ea165247567bab2e052f3da266b9fd3e",
+      "export_edits": []
+    },
+    {
+      "path": "requirements-research.txt",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8d9bcd827405e66cf18839c26970862131d020d59d6309470222e7b61b336152",
+      "prepared_sha256": "8d9bcd827405e66cf18839c26970862131d020d59d6309470222e7b61b336152",
+      "export_sha256": "8d9bcd827405e66cf18839c26970862131d020d59d6309470222e7b61b336152",
+      "export_edits": []
+    },
+    {
+      "path": "requirements.txt",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e4bd711f05a76f60b630dab65e2fef6b8484b4c868dbc872e5e3169b65130b1b",
+      "prepared_sha256": "e4bd711f05a76f60b630dab65e2fef6b8484b4c868dbc872e5e3169b65130b1b",
+      "export_sha256": "e4bd711f05a76f60b630dab65e2fef6b8484b4c868dbc872e5e3169b65130b1b",
+      "export_edits": []
+    },
+    {
+      "path": "gui/app.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "fe27a0955ac5134b2997468a70ddc133e13f0786a323454b4839e1834bcc4685",
+      "prepared_sha256": "fe27a0955ac5134b2997468a70ddc133e13f0786a323454b4839e1834bcc4685",
+      "export_sha256": "e48346bb5ccb5802f889070a3e74072037ae0c3b233248947c53b69053de291e",
+      "export_edits": [
+        "Include canonical legacy UI and desktop loader; prepared bytes were deduplicated under migration storage.",
+        "Disable legacy Streamlit script before importing loaders or accessing private data."
+      ]
+    },
+    {
+      "path": "gui/desk_loader.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e99f7c99a3ebd7da03c198aea496ed590c252c5a9256e3abc72b2684ff093a89",
+      "prepared_sha256": "e99f7c99a3ebd7da03c198aea496ed590c252c5a9256e3abc72b2684ff093a89",
+      "export_sha256": "da69aef9f4b00516b7ba2e1c1bf1c625cfc6bdcb13b69e737bbfad9ec4fdfb33",
+      "export_edits": [
+        "Include canonical legacy UI and desktop loader; prepared bytes were deduplicated under migration storage."
+      ]
+    },
+    {
+      "path": "gui_desktop/app.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "489f48d7c0d78c119aeab3cc9341da52024bfcfa8338cf6236eb3020b118124e",
+      "prepared_sha256": "489f48d7c0d78c119aeab3cc9341da52024bfcfa8338cf6236eb3020b118124e",
+      "export_sha256": "27fac4acf9cfb75b7885c85a1164a21dc691059c12894977ff5fdd1e184db97c",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "gui_desktop/export_csv.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "32c0a202f18731b0c87644aaf6b6f2d84ef1aa0a76921d81346092c8f97d761a",
+      "prepared_sha256": "32c0a202f18731b0c87644aaf6b6f2d84ef1aa0a76921d81346092c8f97d761a",
+      "export_sha256": "32c0a202f18731b0c87644aaf6b6f2d84ef1aa0a76921d81346092c8f97d761a",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/formatters.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7348397db494b7fcdaaae5a0002927e506ae4e5cd23389a04444227174902690",
+      "prepared_sha256": "7348397db494b7fcdaaae5a0002927e506ae4e5cd23389a04444227174902690",
+      "export_sha256": "7348397db494b7fcdaaae5a0002927e506ae4e5cd23389a04444227174902690",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/game_lines.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ce3f7f5d8a074499a60acc1c9a14bec6f4310a2ff6f7fbf1706310462cdbff8a",
+      "prepared_sha256": "ce3f7f5d8a074499a60acc1c9a14bec6f4310a2ff6f7fbf1706310462cdbff8a",
+      "export_sha256": "ce3f7f5d8a074499a60acc1c9a14bec6f4310a2ff6f7fbf1706310462cdbff8a",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/market_comparison.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "f861087da717221bd9e7bb4b9cb4ab2838ebfe834126650f0d9640a65fd8dd27",
+      "prepared_sha256": "f861087da717221bd9e7bb4b9cb4ab2838ebfe834126650f0d9640a65fd8dd27",
+      "export_sha256": "f861087da717221bd9e7bb4b9cb4ab2838ebfe834126650f0d9640a65fd8dd27",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/observed_market_display.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "2e166de26572ce3b78bcbb850752b18b9b7476c6c53389120df97ea96f360ac5",
+      "prepared_sha256": "2e166de26572ce3b78bcbb850752b18b9b7476c6c53389120df97ea96f360ac5",
+      "export_sha256": "2e166de26572ce3b78bcbb850752b18b9b7476c6c53389120df97ea96f360ac5",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/paths.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3c008fc3fdca700694a2fa179a95301ed7a447d31278122ab396005ea777a63a",
+      "prepared_sha256": "3c008fc3fdca700694a2fa179a95301ed7a447d31278122ab396005ea777a63a",
+      "export_sha256": "3c008fc3fdca700694a2fa179a95301ed7a447d31278122ab396005ea777a63a",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/presentation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "be37b254fd2d9a765e7ec5585dead973a5fd91ed6cf2ed08c3e48388a58e2a8e",
+      "prepared_sha256": "be37b254fd2d9a765e7ec5585dead973a5fd91ed6cf2ed08c3e48388a58e2a8e",
+      "export_sha256": "be37b254fd2d9a765e7ec5585dead973a5fd91ed6cf2ed08c3e48388a58e2a8e",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/projection_markets.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c14f69de06e3184bf25e29ce350f466b0434bec862c37c6912bbba49c5157d4d",
+      "prepared_sha256": "c14f69de06e3184bf25e29ce350f466b0434bec862c37c6912bbba49c5157d4d",
+      "export_sha256": "c14f69de06e3184bf25e29ce350f466b0434bec862c37c6912bbba49c5157d4d",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/projection_sort.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1a997a6ca7d7e2382d9470bb61c47d407d4ff315888522261be67b8245530ffb",
+      "prepared_sha256": "1a997a6ca7d7e2382d9470bb61c47d407d4ff315888522261be67b8245530ffb",
+      "export_sha256": "1a997a6ca7d7e2382d9470bb61c47d407d4ff315888522261be67b8245530ffb",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/research_browse.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9fbe78c6c0c301f49245bf53ffcf9b87071009329058053f221be9140e31db07",
+      "prepared_sha256": "9fbe78c6c0c301f49245bf53ffcf9b87071009329058053f221be9140e31db07",
+      "export_sha256": "9fbe78c6c0c301f49245bf53ffcf9b87071009329058053f221be9140e31db07",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/theme.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "570c6415b9ec813e1cfd9b33f97e12d68de408513061d6de37b8c71eb1405122",
+      "prepared_sha256": "570c6415b9ec813e1cfd9b33f97e12d68de408513061d6de37b8c71eb1405122",
+      "export_sha256": "570c6415b9ec813e1cfd9b33f97e12d68de408513061d6de37b8c71eb1405122",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "4a9a19e5194a67d44d92b2533d2326eaf5e4f52caefdaa754e561854c8dcc2fa",
+      "prepared_sha256": "4a9a19e5194a67d44d92b2533d2326eaf5e4f52caefdaa754e561854c8dcc2fa",
+      "export_sha256": "4a9a19e5194a67d44d92b2533d2326eaf5e4f52caefdaa754e561854c8dcc2fa",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/__main__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "b93d46277d1de74229359ee4b8c758af22e05ffcd97ca35a141a1adbd5805784",
+      "prepared_sha256": "b93d46277d1de74229359ee4b8c758af22e05ffcd97ca35a141a1adbd5805784",
+      "export_sha256": "180ae769afb1d03b9704e1c3f1760b834e9ec972f44c05f4769c5bbc055af20c",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "gui_desktop/pages/bets.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "31bf585c1ac28c15ba8f9ce539299ab994a242e82db3437f0d30d39d3f1c5934",
+      "prepared_sha256": "31bf585c1ac28c15ba8f9ce539299ab994a242e82db3437f0d30d39d3f1c5934",
+      "export_sha256": "31bf585c1ac28c15ba8f9ce539299ab994a242e82db3437f0d30d39d3f1c5934",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/chat_picks.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "31eeba0180db2310e5137934bceea3c997be79df909fa6ed1c7ea85350df78c2",
+      "prepared_sha256": "31eeba0180db2310e5137934bceea3c997be79df909fa6ed1c7ea85350df78c2",
+      "export_sha256": "31eeba0180db2310e5137934bceea3c997be79df909fa6ed1c7ea85350df78c2",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/daily.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7c4ab38e82e54e9b58985e16911320c3053204655d0896fcd340077a3a5a6448",
+      "prepared_sha256": "7c4ab38e82e54e9b58985e16911320c3053204655d0896fcd340077a3a5a6448",
+      "export_sha256": "7c4ab38e82e54e9b58985e16911320c3053204655d0896fcd340077a3a5a6448",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/desk.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "a89022b1213023bfa8c2e440926fba763b000da8e89d371403c9a08eef9f5e9e",
+      "prepared_sha256": "a89022b1213023bfa8c2e440926fba763b000da8e89d371403c9a08eef9f5e9e",
+      "export_sha256": "a89022b1213023bfa8c2e440926fba763b000da8e89d371403c9a08eef9f5e9e",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/evidence.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "66ce9b1e873b82b1ec927c74b7e2dfaaafa95d4532c68c921e3b5732cea2678e",
+      "prepared_sha256": "66ce9b1e873b82b1ec927c74b7e2dfaaafa95d4532c68c921e3b5732cea2678e",
+      "export_sha256": "66ce9b1e873b82b1ec927c74b7e2dfaaafa95d4532c68c921e3b5732cea2678e",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/experiments.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ca8d7b4cc3b9a1c49d3243526e415c77a36f2c43eb010fffb0e9e8ccc17847d0",
+      "prepared_sha256": "ca8d7b4cc3b9a1c49d3243526e415c77a36f2c43eb010fffb0e9e8ccc17847d0",
+      "export_sha256": "ca8d7b4cc3b9a1c49d3243526e415c77a36f2c43eb010fffb0e9e8ccc17847d0",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/football_picks.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c509bc5d4e833fdf7a3bf50e057a59b86d98246065215b0411da7f456841f305",
+      "prepared_sha256": "c509bc5d4e833fdf7a3bf50e057a59b86d98246065215b0411da7f456841f305",
+      "export_sha256": "c509bc5d4e833fdf7a3bf50e057a59b86d98246065215b0411da7f456841f305",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/football_results.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e985868714fc366f42e9a326d4e1ecc1415c641703e3da1b3e1fa69587240cd0",
+      "prepared_sha256": "e985868714fc366f42e9a326d4e1ecc1415c641703e3da1b3e1fa69587240cd0",
+      "export_sha256": "e985868714fc366f42e9a326d4e1ecc1415c641703e3da1b3e1fa69587240cd0",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/games.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "4a3156722c5db0570213ad10db4e75dc5f2a07729e4657ca052f5a6e25f5a112",
+      "prepared_sha256": "4a3156722c5db0570213ad10db4e75dc5f2a07729e4657ca052f5a6e25f5a112",
+      "export_sha256": "4a3156722c5db0570213ad10db4e75dc5f2a07729e4657ca052f5a6e25f5a112",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/live_picks.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "b244206ee540feada222b6fe35b6da0be5268e596a3dfee3e83a4b1a5a2231a1",
+      "prepared_sha256": "b244206ee540feada222b6fe35b6da0be5268e596a3dfee3e83a4b1a5a2231a1",
+      "export_sha256": "b244206ee540feada222b6fe35b6da0be5268e596a3dfee3e83a4b1a5a2231a1",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/practice.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "a1e293efd79ae14259828fcffeef944582bcd28bba03ceb9bceb13423632997f",
+      "prepared_sha256": "a1e293efd79ae14259828fcffeef944582bcd28bba03ceb9bceb13423632997f",
+      "export_sha256": "a1e293efd79ae14259828fcffeef944582bcd28bba03ceb9bceb13423632997f",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/research.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ac4f275c938fe190eba6913287c686d6dc1700d36d872e5a8f91dfca26fc3581",
+      "prepared_sha256": "ac4f275c938fe190eba6913287c686d6dc1700d36d872e5a8f91dfca26fc3581",
+      "export_sha256": "ac4f275c938fe190eba6913287c686d6dc1700d36d872e5a8f91dfca26fc3581",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/suggestions.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "f947e85b6f1cf9fd92b33dab5398ebc080d9d806f6779391d56b658e5e8b4e01",
+      "prepared_sha256": "f947e85b6f1cf9fd92b33dab5398ebc080d9d806f6779391d56b658e5e8b4e01",
+      "export_sha256": "f947e85b6f1cf9fd92b33dab5398ebc080d9d806f6779391d56b658e5e8b4e01",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/tracker.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "bde1966f1ed706a35bfc443f5f2d91220a93c96cdf72320fc98cfd5a9067c802",
+      "prepared_sha256": "bde1966f1ed706a35bfc443f5f2d91220a93c96cdf72320fc98cfd5a9067c802",
+      "export_sha256": "bde1966f1ed706a35bfc443f5f2d91220a93c96cdf72320fc98cfd5a9067c802",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/pages/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7e0a0d8c88f3b032c49e1a0fdc207ecfed6f0eb75d0f5aeddb6c8de4ac38042d",
+      "prepared_sha256": "7e0a0d8c88f3b032c49e1a0fdc207ecfed6f0eb75d0f5aeddb6c8de4ac38042d",
+      "export_sha256": "7e0a0d8c88f3b032c49e1a0fdc207ecfed6f0eb75d0f5aeddb6c8de4ac38042d",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/widgets/dataframe_table.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "de48f87e8b99138aa1359e17ed59c7e737f460b6d9fa23ab8d61462cb50dbd84",
+      "prepared_sha256": "de48f87e8b99138aa1359e17ed59c7e737f460b6d9fa23ab8d61462cb50dbd84",
+      "export_sha256": "de48f87e8b99138aa1359e17ed59c7e737f460b6d9fa23ab8d61462cb50dbd84",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/widgets/disclosure.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8ff93b1b5e208fe6bfcc4878f32069befcf6acb74f942f6c29b55e91aac9ef44",
+      "prepared_sha256": "8ff93b1b5e208fe6bfcc4878f32069befcf6acb74f942f6c29b55e91aac9ef44",
+      "export_sha256": "8ff93b1b5e208fe6bfcc4878f32069befcf6acb74f942f6c29b55e91aac9ef44",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/widgets/filter_bar.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "31860501c3e6be414c1a003e550f18f331eeaf0e565bee1747b226155bb02b1c",
+      "prepared_sha256": "31860501c3e6be414c1a003e550f18f331eeaf0e565bee1747b226155bb02b1c",
+      "export_sha256": "31860501c3e6be414c1a003e550f18f331eeaf0e565bee1747b226155bb02b1c",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/widgets/quote_refresh.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "bc50f981be19e9b8af7fd9d82b9aee7bdcddb0f3e5b4dc6c1c38e7b8e35bcace",
+      "prepared_sha256": "bc50f981be19e9b8af7fd9d82b9aee7bdcddb0f3e5b4dc6c1c38e7b8e35bcace",
+      "export_sha256": "bc50f981be19e9b8af7fd9d82b9aee7bdcddb0f3e5b4dc6c1c38e7b8e35bcace",
+      "export_edits": []
+    },
+    {
+      "path": "gui_desktop/widgets/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ea2ee7395d78f8d0025540724723814ac5145f0d3a8ed5029cff83cfe12ca50d",
+      "prepared_sha256": "ea2ee7395d78f8d0025540724723814ac5145f0d3a8ed5029cff83cfe12ca50d",
+      "export_sha256": "ea2ee7395d78f8d0025540724723814ac5145f0d3a8ed5029cff83cfe12ca50d",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/chat_history.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "768f0076f75fc4200277d6d6636a0637c38fe414c6cd6059bc74bfbcd033a764",
+      "prepared_sha256": "768f0076f75fc4200277d6d6636a0637c38fe414c6cd6059bc74bfbcd033a764",
+      "export_sha256": "768f0076f75fc4200277d6d6636a0637c38fe414c6cd6059bc74bfbcd033a764",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/core.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "b24baf245621ec8126476b4e282df8ccd4fba06ec9773958f7220c5eda703fa2",
+      "prepared_sha256": "b24baf245621ec8126476b4e282df8ccd4fba06ec9773958f7220c5eda703fa2",
+      "export_sha256": "b24baf245621ec8126476b4e282df8ccd4fba06ec9773958f7220c5eda703fa2",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/live_tracking.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "64e06baf5cb05322e2a71bc70d334fea462f01d24e19fc706319fbc2348c4475",
+      "prepared_sha256": "64e06baf5cb05322e2a71bc70d334fea462f01d24e19fc706319fbc2348c4475",
+      "export_sha256": "2820656c0832194bbc2227ee02f0d0ab75b5644be651ebe45d9bde36f6f4c558",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "paper_experiments/market_context.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "28d0131e4b837ec58bb96bf96de00c337ec5b3fea515adfc5427d2f6a2ba65be",
+      "prepared_sha256": "28d0131e4b837ec58bb96bf96de00c337ec5b3fea515adfc5427d2f6a2ba65be",
+      "export_sha256": "28d0131e4b837ec58bb96bf96de00c337ec5b3fea515adfc5427d2f6a2ba65be",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/practice.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9eb9d7de0ba877a99f1bd30664156cd6a08a2c73862ce0012e5b976f941475c9",
+      "prepared_sha256": "9eb9d7de0ba877a99f1bd30664156cd6a08a2c73862ce0012e5b976f941475c9",
+      "export_sha256": "9eb9d7de0ba877a99f1bd30664156cd6a08a2c73862ce0012e5b976f941475c9",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/published_results.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "8bbc4f095a36998ef556b584d77dbd2d276ac81e064a1a2bda553bd7239fdbd3",
+      "prepared_sha256": "8bbc4f095a36998ef556b584d77dbd2d276ac81e064a1a2bda553bd7239fdbd3",
+      "export_sha256": "2c5089b7a17fc484cc9fd311518632e02f99c08ab6bb2232572af3da22d0c219",
+      "export_edits": [
+        "Refuse paper-result manifest symlink before hashing; existing stricter per-file checks retained."
+      ]
+    },
+    {
+      "path": "paper_experiments/refresh_prices.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3a59a796a1a31c2bad2feff3c8e93d29d67355773b3f9342622c36988a817989",
+      "prepared_sha256": "3a59a796a1a31c2bad2feff3c8e93d29d67355773b3f9342622c36988a817989",
+      "export_sha256": "a360168bb349a3e8a26ac650510de28ebe70bcb45cd944139ba1da0c3c705795",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "paper_experiments/screenshot_picks.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "541e6528155f66de1f667205d3171ac9df4967b6cbd7a3d2e15d70be31428d23",
+      "prepared_sha256": "541e6528155f66de1f667205d3171ac9df4967b6cbd7a3d2e15d70be31428d23",
+      "export_sha256": "541e6528155f66de1f667205d3171ac9df4967b6cbd7a3d2e15d70be31428d23",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/shadow_grades.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "cefc2cb97329178fe04805584f49013a65f26e8bfaa7bebe4582a4f73f16d30d",
+      "prepared_sha256": "cefc2cb97329178fe04805584f49013a65f26e8bfaa7bebe4582a4f73f16d30d",
+      "export_sha256": "cefc2cb97329178fe04805584f49013a65f26e8bfaa7bebe4582a4f73f16d30d",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/shadow_summary.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "a28e993e186b39525700526c9ed6374aae431abd1c8a1bfedc2d85d7a5647a41",
+      "prepared_sha256": "a28e993e186b39525700526c9ed6374aae431abd1c8a1bfedc2d85d7a5647a41",
+      "export_sha256": "a28e993e186b39525700526c9ed6374aae431abd1c8a1bfedc2d85d7a5647a41",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/suggestions.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1d08e4a6d059044dc18427eff21bd6a690003f1eaf1ce1631d2f75382e768bb9",
+      "prepared_sha256": "1d08e4a6d059044dc18427eff21bd6a690003f1eaf1ce1631d2f75382e768bb9",
+      "export_sha256": "1d08e4a6d059044dc18427eff21bd6a690003f1eaf1ce1631d2f75382e768bb9",
+      "export_edits": []
+    },
+    {
+      "path": "paper_experiments/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9bab1e6e07e38486de9f56fb4abeacc5e1bd532b6682832f00d898962901b37e",
+      "prepared_sha256": "9bab1e6e07e38486de9f56fb4abeacc5e1bd532b6682832f00d898962901b37e",
+      "export_sha256": "9bab1e6e07e38486de9f56fb4abeacc5e1bd532b6682832f00d898962901b37e",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/archive_game_opening_quotes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "795ff873df2be68adcf0c54cc70967ee2a864d67de2c8d9ddc01eb881095f32e",
+      "prepared_sha256": "795ff873df2be68adcf0c54cc70967ee2a864d67de2c8d9ddc01eb881095f32e",
+      "export_sha256": "89171ea1a815fe8e792ffa5e34fbdb36c25c54a375ea997865b4919cfa840e56",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/archive_season_opening_quotes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "84583f799e3b51ceafe1911cae84741addabd16ea42313683e6e86eb83debf30",
+      "prepared_sha256": "84583f799e3b51ceafe1911cae84741addabd16ea42313683e6e86eb83debf30",
+      "export_sha256": "1dc33370ddf2eccdf253576e4aad633d18c4576b1d82e0578fefec416c45c781",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/assess_betting_readiness.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "689e8eb3dab8fe35934fba379bfa5213014434772eb94e6e5b71a14d36b1b8c7",
+      "prepared_sha256": "689e8eb3dab8fe35934fba379bfa5213014434772eb94e6e5b71a14d36b1b8c7",
+      "export_sha256": "5df1ad8531629c73009228fa3efe222d7e769f8f0e68785b9f04867dcb640973",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/audit_qb_rushing.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "066d2f8ff316edb63bf36f65f7b050bb82e06155eefea0f5fd8e6306dbe503a3",
+      "prepared_sha256": "066d2f8ff316edb63bf36f65f7b050bb82e06155eefea0f5fd8e6306dbe503a3",
+      "export_sha256": "b04cf950817c573a96fcd8d601546f3e98f5051c3e3bfba13114e5508f6bcd21",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/box_score_baseline.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "dc2d8459d8fa38023a356c0540a952d2f75a14e20ea534df59880ffd62091534",
+      "prepared_sha256": "dc2d8459d8fa38023a356c0540a952d2f75a14e20ea534df59880ffd62091534",
+      "export_sha256": "dc2d8459d8fa38023a356c0540a952d2f75a14e20ea534df59880ffd62091534",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/build_active_roster_index.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3a950bf4bd99f8a10d47acf274d7be092bf2a0fd70f8e4223a95046fec8506a7",
+      "prepared_sha256": "3a950bf4bd99f8a10d47acf274d7be092bf2a0fd70f8e4223a95046fec8506a7",
+      "export_sha256": "f5cd0ca15718a3e312b409107ee59fbf468e21c0b4b10ce699c7116f493b6c73",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_box_score_forecasts.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "fcaf92e5b8140d5012162193b89d8a5cd02f6ddf0cd900e2eb446aac7a21834b",
+      "prepared_sha256": "fcaf92e5b8140d5012162193b89d8a5cd02f6ddf0cd900e2eb446aac7a21834b",
+      "export_sha256": "877587042d2cc67bea4bfd9b277db5d6c7e618dc81493aaff7fff97ccfe3f5b5",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_depth_chart_snapshot.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "0bdcbd1d155da353609678465cf3e4f9bf05acfaf7d78f0f3b7742a5ae710eb8",
+      "prepared_sha256": "0bdcbd1d155da353609678465cf3e4f9bf05acfaf7d78f0f3b7742a5ae710eb8",
+      "export_sha256": "9e66d0d245a42789d3d7bdc36655c9f9b40cb21659da418bf930723e20fc52ab",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_game_rec_trust.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "4656438fff28d6cf522a3f02164828388712f64a491cb74f5e909d19595de227",
+      "prepared_sha256": "4656438fff28d6cf522a3f02164828388712f64a491cb74f5e909d19595de227",
+      "export_sha256": "9818e0c8dfe625b431917e393034401224b6cc78405e4a642205d90ad48049b9",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_identity_crosswalk.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c644435f52692baa4ce5a210e0b2450ec3ff159237e873bd54ff326f0448ae1e",
+      "prepared_sha256": "c644435f52692baa4ce5a210e0b2450ec3ff159237e873bd54ff326f0448ae1e",
+      "export_sha256": "c8f554b5bc3a499912ee160c06e40a1e3997d441195b5301b3a0e733a7c8113c",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_nfl_inactives.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2e46accc79ba19bc818d886cce9ab0589d45e0cf6f87fa8ec5983de9c682d30c",
+      "prepared_sha256": "2e46accc79ba19bc818d886cce9ab0589d45e0cf6f87fa8ec5983de9c682d30c",
+      "export_sha256": "c4aa995ac9caf567cd6a091ffbb966498a7d16982364dee1137940eb03014beb",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_ourlads_depth_snapshot.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "a79e4f7d1e38ee445f2b7e83a4a3d2f290a28fa401d590b5b27e1b74f715a8a0",
+      "prepared_sha256": "a79e4f7d1e38ee445f2b7e83a4a3d2f290a28fa401d590b5b27e1b74f715a8a0",
+      "export_sha256": "52b00e0df22c3294eb11fb11f5b09896d8d9a8010a8c86ee22f026ac3c81a7a6",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_paper_prop_desk.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ca880fb857d69e276405367ca94f5e8730b45a618ff9dda0eb14c9ed96f288ff",
+      "prepared_sha256": "ca880fb857d69e276405367ca94f5e8730b45a618ff9dda0eb14c9ed96f288ff",
+      "export_sha256": "b0ea9d46111053c03cdbef7c923961bf667fab430051d133e0c9ced35c6c61c2",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_passing_yards_baseline.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "79e8c785a92a91d3f3c569c39338c8cf5dccb91a3c7797f3aebe3775927c7fba",
+      "prepared_sha256": "79e8c785a92a91d3f3c569c39338c8cf5dccb91a3c7797f3aebe3775927c7fba",
+      "export_sha256": "fb524c88693e20f28392c9b78c74b1a62f84382bc846c07519ffe2238a2ac328",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_passing_yards_outcomes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "29a1051416880df6da1fe85075d3cc7b3dab841cc8ac5860a8dc19a59a9939f9",
+      "prepared_sha256": "29a1051416880df6da1fe85075d3cc7b3dab841cc8ac5860a8dc19a59a9939f9",
+      "export_sha256": "a2f674eb657965c35f898e5eb5ccf42e3deb07a11c9040cac13ce903dd2f34e7",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_pbp_prop_outcomes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "eea3d737f7b4a321fed338df2c9241e548d6c18eb5f7db0a27da8b384bb918f1",
+      "prepared_sha256": "eea3d737f7b4a321fed338df2c9241e548d6c18eb5f7db0a27da8b384bb918f1",
+      "export_sha256": "1c87b13bfa1107bdf4a3e8c7d4019b7f07bad186e5227df78800152cf91c3313",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_player_availability.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2ca63058859c1e7990b5a8ca3a40c0e1530ce9b0626891b712d8409653028544",
+      "prepared_sha256": "2ca63058859c1e7990b5a8ca3a40c0e1530ce9b0626891b712d8409653028544",
+      "export_sha256": "b1c9f357f48a6db0cc45f88ff7023e1f71c33649df4db1cc7a8af961aac5ba06",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_player_prop_outcomes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e4e453e6b1e6f50e5c16f38852ad3e84b8fe382559dfdffef62255fb78557454",
+      "prepared_sha256": "e4e453e6b1e6f50e5c16f38852ad3e84b8fe382559dfdffef62255fb78557454",
+      "export_sha256": "bce43e2733e4d62dd4c93e05bd12515b7e27c5edf5b0bd72504d873bcaee6efc",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/build_season_rec_trust.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "b2a035fd9fb4d43b97dd03c1eac7e6d3340537c5bb41e2c8d7d4962c008ccbbb",
+      "prepared_sha256": "b2a035fd9fb4d43b97dd03c1eac7e6d3340537c5bb41e2c8d7d4962c008ccbbb",
+      "export_sha256": "4fd005317232a6e100dca577e29cf2627c4b1553a7009dedaebafd61798ef9db",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_depth_charts.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8b71395154162b26dc3227d676d38c0bcc1b3c032bec5616fb348b29ed2b13bf",
+      "prepared_sha256": "8b71395154162b26dc3227d676d38c0bcc1b3c032bec5616fb348b29ed2b13bf",
+      "export_sha256": "709c00bba9236d1dd2ab738c9832b3dc2bc9029465fe01fff8a22399c767e3cb",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_espn_injuries.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "283061e641d48757ed70c4ef9c898cf3d0a653bee11ba8495d35e9cd41c6945b",
+      "prepared_sha256": "283061e641d48757ed70c4ef9c898cf3d0a653bee11ba8495d35e9cd41c6945b",
+      "export_sha256": "f40074d8b2ae7dc2ac136ba49d1beb57496c0f775ab9329a4a2654bec448b7d3",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_gamma_nfl_player_props.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e7624d64c30b04c4eb539cd86e8924552d6f260794bacc6826d9fc0990a2deae",
+      "prepared_sha256": "e7624d64c30b04c4eb539cd86e8924552d6f260794bacc6826d9fc0990a2deae",
+      "export_sha256": "eb3b9c1813aaf3b0ec566f0c5b3d871de12006b7ad406d91675156ba9d67d99a",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_kalshi_nfl_player_props.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "22ca5a6ed25d88a370c2163d8a766044856c5acb05cdb712d0615119832c5184",
+      "prepared_sha256": "22ca5a6ed25d88a370c2163d8a766044856c5acb05cdb712d0615119832c5184",
+      "export_sha256": "057019aebbb4efece403a71e951fd3ef8748e8ee5ebfc0b98088734c038024a1",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_nflverse.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7529a3d7e4f289428dac21df28f2345b57d911106fe707668d90a217461bb49a",
+      "prepared_sha256": "7529a3d7e4f289428dac21df28f2345b57d911106fe707668d90a217461bb49a",
+      "export_sha256": "45699578a3e445d8eee67eb25136ba91ff405cfc4548b8ab0587b20c8cc73288",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_nflverse_pbp.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ab9a8e4ffe6c25b24342dd7d8bf81cd641a90f7ea73c4dd123f6874d13e29514",
+      "prepared_sha256": "ab9a8e4ffe6c25b24342dd7d8bf81cd641a90f7ea73c4dd123f6874d13e29514",
+      "export_sha256": "c64e937029944e8d42ebf6ab59d9e141ab5c72bd471628e82b22a6d0cc648ec7",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_nfl_inactives.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "f0c6d6905e3646eca47829bc5f71fd09534f11a979c732020d8497067014d611",
+      "prepared_sha256": "f0c6d6905e3646eca47829bc5f71fd09534f11a979c732020d8497067014d611",
+      "export_sha256": "19cc5519f537af2326f0be9aa07f2974d6ca1dba66e75b19107a9547ff470301",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_ourlads_depth.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "64583f16ce6c7ce9630859259d6134b837c8da4be70ccd14f68f30e4af4d0bb8",
+      "prepared_sha256": "64583f16ce6c7ce9630859259d6134b837c8da4be70ccd14f68f30e4af4d0bb8",
+      "export_sha256": "7498e10704654dada5106a4e2aeea5ff46a12c4a7b5e42dd30502b98f1b980a1",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/capture_polymarket_us_nfl_player_props.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "d339c8126aeee7345648c914d2c8bc790de51f5337b9cac1f4285c14a7624714",
+      "prepared_sha256": "d339c8126aeee7345648c914d2c8bc790de51f5337b9cac1f4285c14a7624714",
+      "export_sha256": "b8e585d6ec27d77a82d5c0ce740581ef64a5a60ec5ae5930cc5f6a2097817621",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/common.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "dd5c4996cb674361993df60ceacabd2701a0e2dc58fbd5e0ecfd1d8222714055",
+      "prepared_sha256": "dd5c4996cb674361993df60ceacabd2701a0e2dc58fbd5e0ecfd1d8222714055",
+      "export_sha256": "dd5c4996cb674361993df60ceacabd2701a0e2dc58fbd5e0ecfd1d8222714055",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/depth_charts.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "b0e7a16e555f591fcb16e580213f01b5bbae4c598f4088479453da777efe68bd",
+      "prepared_sha256": "b0e7a16e555f591fcb16e580213f01b5bbae4c598f4088479453da777efe68bd",
+      "export_sha256": "b0e7a16e555f591fcb16e580213f01b5bbae4c598f4088479453da777efe68bd",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/espn_live_box_outcomes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "313307d995b6f03c1a74c27533eaba7ab37641f329cf79b11696e25a036d87e6",
+      "prepared_sha256": "313307d995b6f03c1a74c27533eaba7ab37641f329cf79b11696e25a036d87e6",
+      "export_sha256": "313307d995b6f03c1a74c27533eaba7ab37641f329cf79b11696e25a036d87e6",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/fetch_polymarket_us_positions.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "a668a017767d6b22a08b5bf57eeec41cde5c774d67d6a06c6e9a6baf843525d0",
+      "prepared_sha256": "a668a017767d6b22a08b5bf57eeec41cde5c774d67d6a06c6e9a6baf843525d0",
+      "export_sha256": "0895610a020d2cd2b8cd0b80a4d366f66813b23a5a9a4fe88212ffe2b93c61f9",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/freeze_paper_opening_snapshot.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7308727ab78c6784e489622bc04088bd7df47aee999e9ace5220c07ba72a974b",
+      "prepared_sha256": "7308727ab78c6784e489622bc04088bd7df47aee999e9ace5220c07ba72a974b",
+      "export_sha256": "5a3db65b95a5b81c1d66ed85ca93e630e6c663293f1c5964fd808b4e2bdb5cde",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/game_projections.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "4c1af82bb6a75f654f1e1161e0483c34ab5f80a31989f7ada61ab32abc0979c3",
+      "prepared_sha256": "4c1af82bb6a75f654f1e1161e0483c34ab5f80a31989f7ada61ab32abc0979c3",
+      "export_sha256": "9a40ddbfa4ed4cc54a1aab707d69df262d4ada3808f8a129c3cd069a8c4ea39e",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/gamma_player_props.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "10d0fb87e46bc114ab5e6b151b7c37f8b1b485b19803eb6e637c56a074b5b16a",
+      "prepared_sha256": "10d0fb87e46bc114ab5e6b151b7c37f8b1b485b19803eb6e637c56a074b5b16a",
+      "export_sha256": "10d0fb87e46bc114ab5e6b151b7c37f8b1b485b19803eb6e637c56a074b5b16a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/grade_game_projections.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ba007c7cdc47c3c0aaa555174d25de4352917b539c39b35f854576158429f474",
+      "prepared_sha256": "ba007c7cdc47c3c0aaa555174d25de4352917b539c39b35f854576158429f474",
+      "export_sha256": "5b7aa4f8fcc8606122548338f24c29c1b3765f283d8131f6a453dc753946bdb4",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/grade_game_vs_opening_quotes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2f9f9723315c6faa0401c86462936db49157bbb8f4e4f8d6ce16cdb865aed857",
+      "prepared_sha256": "2f9f9723315c6faa0401c86462936db49157bbb8f4e4f8d6ce16cdb865aed857",
+      "export_sha256": "cd0b53de8216cc4547802d65c05d834bb1fbcbd8b0a2fea2dad3704759608d94",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/grade_paper_vs_opening_quotes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e985f64d34b6e11ba00bf9bc5652ef9964d9965f512d10691ea0df1032dbe15b",
+      "prepared_sha256": "e985f64d34b6e11ba00bf9bc5652ef9964d9965f512d10691ea0df1032dbe15b",
+      "export_sha256": "fc735b50a041bb3d5bbc2e42f5ba76ebd78441c0fbd8dc5945ec02b7eb2c8410",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/grade_season_open_settle_2025.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "fe5ce9cde2deaa6b31556cfbfd8e3f004e0e62279db8fe93dd6d5f574675428b",
+      "prepared_sha256": "fe5ce9cde2deaa6b31556cfbfd8e3f004e0e62279db8fe93dd6d5f574675428b",
+      "export_sha256": "63b263263f21b6dd00835ca1d815fed34189e30ddd4577acdad9ad917ce55d9b",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/grade_season_projections.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ea0179557ea8102546f5e3bda5afef1d2e441229215c32a15b8bd0808bfe3580",
+      "prepared_sha256": "ea0179557ea8102546f5e3bda5afef1d2e441229215c32a15b8bd0808bfe3580",
+      "export_sha256": "8d55be9cc4d04cb6fe44194411e2fe85d92ba87fee18bc59150af4603c646406",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/join_gamma_box_settlement.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "da03d456dd5548bc4166fdbeb4fca18bb182a0123dff0781fed7bed97e674f14",
+      "prepared_sha256": "da03d456dd5548bc4166fdbeb4fca18bb182a0123dff0781fed7bed97e674f14",
+      "export_sha256": "829e4953e04ef3734db1a7746ba7e81ee3c19992bf0a18dcc1047751d83e0c74",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/kalshi_player_props.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2008f6eee42fee33d1185afb48acdce9be27e3c243b3ed46abb80aa88065f674",
+      "prepared_sha256": "2008f6eee42fee33d1185afb48acdce9be27e3c243b3ed46abb80aa88065f674",
+      "export_sha256": "2008f6eee42fee33d1185afb48acdce9be27e3c243b3ed46abb80aa88065f674",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/lane06_paths.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9e5296f65e63d068e2a2522396e8f3833ef99e28e7f934e5003f25e3bc99bc0b",
+      "prepared_sha256": "9e5296f65e63d068e2a2522396e8f3833ef99e28e7f934e5003f25e3bc99bc0b",
+      "export_sha256": "9e5296f65e63d068e2a2522396e8f3833ef99e28e7f934e5003f25e3bc99bc0b",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/method_hashes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8cf263284ef9aebb1a12593058f46bc54eaa34b647b0972bebbecbd5f0f0ad50",
+      "prepared_sha256": "8cf263284ef9aebb1a12593058f46bc54eaa34b647b0972bebbecbd5f0f0ad50",
+      "export_sha256": "8cf263284ef9aebb1a12593058f46bc54eaa34b647b0972bebbecbd5f0f0ad50",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/nfl_inactives.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8817a905fafbd8fa90a9ebe9ce3133c1d8f625688d444a4b2ff1dfc9db69dcfd",
+      "prepared_sha256": "8817a905fafbd8fa90a9ebe9ce3133c1d8f625688d444a4b2ff1dfc9db69dcfd",
+      "export_sha256": "8817a905fafbd8fa90a9ebe9ce3133c1d8f625688d444a4b2ff1dfc9db69dcfd",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/ourlads_depth.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3ba615f93f78bbea219ea3ab0370b1623c58953ffa401c1dd42a46724bb990e6",
+      "prepared_sha256": "3ba615f93f78bbea219ea3ab0370b1623c58953ffa401c1dd42a46724bb990e6",
+      "export_sha256": "3ba615f93f78bbea219ea3ab0370b1623c58953ffa401c1dd42a46724bb990e6",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/paper_ledger.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "72541f8f01fef35e108863466c708c3c06f05e1ea7c53f5c83e1cc4eab7f5aad",
+      "prepared_sha256": "72541f8f01fef35e108863466c708c3c06f05e1ea7c53f5c83e1cc4eab7f5aad",
+      "export_sha256": "72541f8f01fef35e108863466c708c3c06f05e1ea7c53f5c83e1cc4eab7f5aad",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/paper_prop_diagnostics.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c1b09208919211ca4b064d5d0acebf4e33f9707c7bca7938eb136d34e718e38d",
+      "prepared_sha256": "c1b09208919211ca4b064d5d0acebf4e33f9707c7bca7938eb136d34e718e38d",
+      "export_sha256": "c1b09208919211ca4b064d5d0acebf4e33f9707c7bca7938eb136d34e718e38d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/player_availability.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "efe8aeb4ddbf8d74547ec2f63973251a961165f02cccd66eb725685a8582624a",
+      "prepared_sha256": "efe8aeb4ddbf8d74547ec2f63973251a961165f02cccd66eb725685a8582624a",
+      "export_sha256": "efe8aeb4ddbf8d74547ec2f63973251a961165f02cccd66eb725685a8582624a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/polymarket_schedule.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9f8bec2f75f40b7e20287860715d09b49bca2bff50fa046cde301700078a0690",
+      "prepared_sha256": "9f8bec2f75f40b7e20287860715d09b49bca2bff50fa046cde301700078a0690",
+      "export_sha256": "9f8bec2f75f40b7e20287860715d09b49bca2bff50fa046cde301700078a0690",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/polymarket_us_creds.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "29cdcf2491cd8d9bc4bb591ff2d03fa2c4db5c1cf8be0419d79c6c621144d96a",
+      "prepared_sha256": "29cdcf2491cd8d9bc4bb591ff2d03fa2c4db5c1cf8be0419d79c6c621144d96a",
+      "export_sha256": "29cdcf2491cd8d9bc4bb591ff2d03fa2c4db5c1cf8be0419d79c6c621144d96a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/polymarket_us_nfl.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7221f1233558d1ee253548a15b8524fbb5993695ee4414f5c879c2b73bbfdc87",
+      "prepared_sha256": "7221f1233558d1ee253548a15b8524fbb5993695ee4414f5c879c2b73bbfdc87",
+      "export_sha256": "7221f1233558d1ee253548a15b8524fbb5993695ee4414f5c879c2b73bbfdc87",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/polymarket_us_player_props.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "0bd2757d7ef81b7f4c5b84cb2fa08da22de8a56aafc635e666fd3f30ddfdb443",
+      "prepared_sha256": "0bd2757d7ef81b7f4c5b84cb2fa08da22de8a56aafc635e666fd3f30ddfdb443",
+      "export_sha256": "0bd2757d7ef81b7f4c5b84cb2fa08da22de8a56aafc635e666fd3f30ddfdb443",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/probe_public_source.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3c77b90d5363a30c3f642d5cf23e7847e75d199101f451700e2b752596b58c5d",
+      "prepared_sha256": "3c77b90d5363a30c3f642d5cf23e7847e75d199101f451700e2b752596b58c5d",
+      "export_sha256": "cf2b205117eef974b9b309b05e8b88a12fa5f7ba2556fe5f326b7aa9eaa507ed",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/prop_families.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7e6e113377b813f257676ab0b44eeb693a921609c75cc3a2d0f8f4bcd1938374",
+      "prepared_sha256": "7e6e113377b813f257676ab0b44eeb693a921609c75cc3a2d0f8f4bcd1938374",
+      "export_sha256": "7e6e113377b813f257676ab0b44eeb693a921609c75cc3a2d0f8f4bcd1938374",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/prove_free_pregame_odds.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c0694763d77d9f171da815a52d33952345734736ec267fc718e77e462b22b98f",
+      "prepared_sha256": "c0694763d77d9f171da815a52d33952345734736ec267fc718e77e462b22b98f",
+      "export_sha256": "453ae54bacae23609f3ca7b88cca3997a3453a0f89c2c320017d369526239a46",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/refresh_football_desktop.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7aa3a3b58d1d1d2f8e5a400675b166d8ec07dd83a2162e7a8695bd677530fa93",
+      "prepared_sha256": "7aa3a3b58d1d1d2f8e5a400675b166d8ec07dd83a2162e7a8695bd677530fa93",
+      "export_sha256": "7757d6e52b1813f28fa2e8c9fed2f29f64551b0b84a9c87f8da1d4827c210f6f",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/refresh_paper_prices.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "563081a5ef8ffe2d635fbf4210d125bccec104942c54bffd50fec70caef26590",
+      "prepared_sha256": "563081a5ef8ffe2d635fbf4210d125bccec104942c54bffd50fec70caef26590",
+      "export_sha256": "57fb15a918794cab48ae83f9cd98886904060631e72760ddfb364853195c7a17",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/rescore_week1_game_fills.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "db109600c34ae1072e77ccd94fe71a53aa61a09c48a207adfb671a2e6a4fc7c7",
+      "prepared_sha256": "db109600c34ae1072e77ccd94fe71a53aa61a09c48a207adfb671a2e6a4fc7c7",
+      "export_sha256": "ba6534885e475f607a68da7f7b79d2752c301bbf9d9d8fa16170b303ac4dc666",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/run_football_research.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "5a96365177c7e1d1c599855dc78e5dd222f5587bb7ccfdc603132adea4880f99",
+      "prepared_sha256": "5a96365177c7e1d1c599855dc78e5dd222f5587bb7ccfdc603132adea4880f99",
+      "export_sha256": "a791fbb9396a5e2012950f0e4cc595c82debac80cfef14cf5c41356aa37b15be",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/run_forecast_challengers.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "317d0110ff2c4ef2639d5c961bf006fe0714042873aaa3a18cce00e9c64d113a",
+      "prepared_sha256": "317d0110ff2c4ef2639d5c961bf006fe0714042873aaa3a18cce00e9c64d113a",
+      "export_sha256": "34d0538bfe7ddb3f4e29b92e716a63f42c05833dbb602d82ddc89c734a67fa60",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/run_game_research.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "89911bf48f92dd4ebac845fe75647b90bec7d05e8fc4a051db02925dea3349a6",
+      "prepared_sha256": "89911bf48f92dd4ebac845fe75647b90bec7d05e8fc4a051db02925dea3349a6",
+      "export_sha256": "c1d4c454a40e3c778bbaf5eef8bb2ce2a28bb023fe3f346497c5181f44f2e2b7",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/run_improvement_program.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8be1524b60a3cada81b01a74bb7b6ec63d0389b4798dc7c4754a0cbf4c9a42ca",
+      "prepared_sha256": "8be1524b60a3cada81b01a74bb7b6ec63d0389b4798dc7c4754a0cbf4c9a42ca",
+      "export_sha256": "431af5a01c4876d37dd34f1301177e2f448eae9b1e13747d591dc2249b524b98",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/run_validation_repair.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2c459acc2cd257298c044b90533332ec6a8b572a2b0e3849521a9def2852fd9a",
+      "prepared_sha256": "2c459acc2cd257298c044b90533332ec6a8b572a2b0e3849521a9def2852fd9a",
+      "export_sha256": "57f00a0c69865f58c572cac0f64b1efe39a9dfd1dfac3c6a0cc7ff41f2024442",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/run_workload_audit.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "cb8c8f7c942c4f452e568013cd81f6a315e4649be4206d164ae022eb18d90bb5",
+      "prepared_sha256": "cb8c8f7c942c4f452e568013cd81f6a315e4649be4206d164ae022eb18d90bb5",
+      "export_sha256": "e2f371bfa3757781631a8d53207319e23e9c9aedafcbfd8cfd65ade590e00ac3",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/schedule_kickoffs.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "6df37f78fe148740487cc33028e3d0f9932c90582ae26e57d5ab6c08ecf45925",
+      "prepared_sha256": "6df37f78fe148740487cc33028e3d0f9932c90582ae26e57d5ab6c08ecf45925",
+      "export_sha256": "6df37f78fe148740487cc33028e3d0f9932c90582ae26e57d5ab6c08ecf45925",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/season_long_features_d040.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "b51e937d77d75cda63c1467ee46b789be12edd9f8c3ef9fff380da67c232e14a",
+      "prepared_sha256": "b51e937d77d75cda63c1467ee46b789be12edd9f8c3ef9fff380da67c232e14a",
+      "export_sha256": "b51e937d77d75cda63c1467ee46b789be12edd9f8c3ef9fff380da67c232e14a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/season_opportunity_d044.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "00cf8b9662c8bc94dd9194df21c34cd156a2dfbd21cfb095215b7a5553bb9c99",
+      "prepared_sha256": "00cf8b9662c8bc94dd9194df21c34cd156a2dfbd21cfb095215b7a5553bb9c99",
+      "export_sha256": "00cf8b9662c8bc94dd9194df21c34cd156a2dfbd21cfb095215b7a5553bb9c99",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/season_projections.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "cb7d347cac075a80be7f170a87de62acee3d113c7f715011c42ad354601f1cb8",
+      "prepared_sha256": "cb7d347cac075a80be7f170a87de62acee3d113c7f715011c42ad354601f1cb8",
+      "export_sha256": "cb7d347cac075a80be7f170a87de62acee3d113c7f715011c42ad354601f1cb8",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/season_rec_upgrades.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "02a30f5154f8060fbdf42c412214483d2972cd8cc6bd74f688a2df2921bb42e4",
+      "prepared_sha256": "02a30f5154f8060fbdf42c412214483d2972cd8cc6bd74f688a2df2921bb42e4",
+      "export_sha256": "02a30f5154f8060fbdf42c412214483d2972cd8cc6bd74f688a2df2921bb42e4",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/settle_paper_ledger.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2cc2c4dad9827406fca494df6309cdfe04be1a714f3a8ddb64ce25b76cb8707f",
+      "prepared_sha256": "2cc2c4dad9827406fca494df6309cdfe04be1a714f3a8ddb64ce25b76cb8707f",
+      "export_sha256": "c2a6e339901536b53f5a04cba8ed0937be1119c123ddd3043fbfa7c3b6e72686",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/smoke_polymarket_us.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "5b1ed7bca39ba5dbd8aafb4623ce052fa6c4a7d3e1ffaf37a7d4b90d9a5e64dc",
+      "prepared_sha256": "5b1ed7bca39ba5dbd8aafb4623ce052fa6c4a7d3e1ffaf37a7d4b90d9a5e64dc",
+      "export_sha256": "33c0831950ee6a92982cab5f2bbf751a45f7ff989ce91a9200bf17b897b4775d",
+      "export_edits": [
+        "Public operational entrypoint fails closed before imports or any source/account/fit/refresh action.",
+        "Place fail-closed guard after docstring/future declarations and before executable imports."
+      ]
+    },
+    {
+      "path": "scripts/team_context_features.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "8a9672e7e441dc6b66f7166a57b1bf5c90f179ad3bb7485e9fea1d0bb6af3934",
+      "prepared_sha256": "8a9672e7e441dc6b66f7166a57b1bf5c90f179ad3bb7485e9fea1d0bb6af3934",
+      "export_sha256": "8a9672e7e441dc6b66f7166a57b1bf5c90f179ad3bb7485e9fea1d0bb6af3934",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/validate_pregame_row.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "09c0827125e2b5ad1a6275e3bac4eb83b3e396f08261fd099bc0147466ed6266",
+      "prepared_sha256": "09c0827125e2b5ad1a6275e3bac4eb83b3e396f08261fd099bc0147466ed6266",
+      "export_sha256": "09c0827125e2b5ad1a6275e3bac4eb83b3e396f08261fd099bc0147466ed6266",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/allocation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e43acc806ce7a2f540d6791ad8f70d5e0af1bc5bfb85968af17687a14f404c9f",
+      "prepared_sha256": "e43acc806ce7a2f540d6791ad8f70d5e0af1bc5bfb85968af17687a14f404c9f",
+      "export_sha256": "3ae29212dab75dd02d092d1fe458c44ae6db27c69208f2a1ced17c22fa433423",
+      "export_edits": [
+        "Reject empty draws, nonfinite budget and negative/fractional/out-of-range OTHER index before indexing or dividing."
+      ]
+    },
+    {
+      "path": "scripts/forecast_research/catalog.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9fb8213ec86494fd8477f13943f05e02f1080499ad7d23f8faf8a90ea99a483e",
+      "prepared_sha256": "9fb8213ec86494fd8477f13943f05e02f1080499ad7d23f8faf8a90ea99a483e",
+      "export_sha256": "9fb8213ec86494fd8477f13943f05e02f1080499ad7d23f8faf8a90ea99a483e",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/challengers.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3ee9a16a26d860913623fb079164e2ffaaf44c8fc416ff888024e1c2896884f6",
+      "prepared_sha256": "3ee9a16a26d860913623fb079164e2ffaaf44c8fc416ff888024e1c2896884f6",
+      "export_sha256": "3ee9a16a26d860913623fb079164e2ffaaf44c8fc416ff888024e1c2896884f6",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/challenger_archive.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1027e22ba9d2856e29bf09785ce897acd5e3aafd7c7e235be9aa53c8810fe6d3",
+      "prepared_sha256": "1027e22ba9d2856e29bf09785ce897acd5e3aafd7c7e235be9aa53c8810fe6d3",
+      "export_sha256": "1027e22ba9d2856e29bf09785ce897acd5e3aafd7c7e235be9aa53c8810fe6d3",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/challenger_program.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "272e4fc24317078f29280c5471886f55f2ca8de7d6115f5c8af2ab9c727c8bab",
+      "prepared_sha256": "272e4fc24317078f29280c5471886f55f2ca8de7d6115f5c8af2ab9c727c8bab",
+      "export_sha256": "272e4fc24317078f29280c5471886f55f2ca8de7d6115f5c8af2ab9c727c8bab",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/challenger_review.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "256878bb4f5bda60355dee72a47cd50a3ebdd9cf4cc3d399b9799ad8ed31cc2d",
+      "prepared_sha256": "256878bb4f5bda60355dee72a47cd50a3ebdd9cf4cc3d399b9799ad8ed31cc2d",
+      "export_sha256": "256878bb4f5bda60355dee72a47cd50a3ebdd9cf4cc3d399b9799ad8ed31cc2d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/context.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7eebd12fdd5c3a6b14be81a96c0c86a6ed461177c930c1af52b5c87d55be3026",
+      "prepared_sha256": "7eebd12fdd5c3a6b14be81a96c0c86a6ed461177c930c1af52b5c87d55be3026",
+      "export_sha256": "7eebd12fdd5c3a6b14be81a96c0c86a6ed461177c930c1af52b5c87d55be3026",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/distribution_audit.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "d1798eb0cb278221ec9b4a985f1e7adb13199770b72085d5eaafc6c491c1558d",
+      "prepared_sha256": "d1798eb0cb278221ec9b4a985f1e7adb13199770b72085d5eaafc6c491c1558d",
+      "export_sha256": "d1798eb0cb278221ec9b4a985f1e7adb13199770b72085d5eaafc6c491c1558d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/evaluation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "cebaf1a15efd0124ee15c4d190d22b12a1903709a9e5a5ccee271b6a672d5656",
+      "prepared_sha256": "cebaf1a15efd0124ee15c4d190d22b12a1903709a9e5a5ccee271b6a672d5656",
+      "export_sha256": "ab5fe5a6cd0953aaf22c82caba6ced8500b34b0b41801d3b9f45ad82ee9a3216",
+      "export_edits": [
+        "Reject nonfinite actual/2D CRPS input rather than silently returning invalid/broadcast score.",
+        "Reject scalar CRPS input at the same shared validation boundary."
+      ]
+    },
+    {
+      "path": "scripts/forecast_research/exposure.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1f085cefef0400e1ce0f884a6625aa11ad8dee9151fe731a5042b1efafc803f1",
+      "prepared_sha256": "1f085cefef0400e1ce0f884a6625aa11ad8dee9151fe731a5042b1efafc803f1",
+      "export_sha256": "1f085cefef0400e1ce0f884a6625aa11ad8dee9151fe731a5042b1efafc803f1",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/fees.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "a7a2fa0cd8ffa7db76c90aa2c24e8e1d8b556108d0e0fe57fa125dbdb2f29f0d",
+      "prepared_sha256": "a7a2fa0cd8ffa7db76c90aa2c24e8e1d8b556108d0e0fe57fa125dbdb2f29f0d",
+      "export_sha256": "a7a2fa0cd8ffa7db76c90aa2c24e8e1d8b556108d0e0fe57fa125dbdb2f29f0d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/fee_schedule.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "d7c993d359cdf7ba5f245741abf168389dcb9f43f145d84dd150552408006d2a",
+      "prepared_sha256": "d7c993d359cdf7ba5f245741abf168389dcb9f43f145d84dd150552408006d2a",
+      "export_sha256": "d7c993d359cdf7ba5f245741abf168389dcb9f43f145d84dd150552408006d2a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/final_calibration.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "993be087354550a4e919e71d7bfd170fbb8b24441c76a5f2aef2fd73a92b09a7",
+      "prepared_sha256": "993be087354550a4e919e71d7bfd170fbb8b24441c76a5f2aef2fd73a92b09a7",
+      "export_sha256": "993be087354550a4e919e71d7bfd170fbb8b24441c76a5f2aef2fd73a92b09a7",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/forward_features.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ceadf93ae97ffd033284f0a51540940d3337a9c327a0c6a3e8cc9203fcf68e39",
+      "prepared_sha256": "ceadf93ae97ffd033284f0a51540940d3337a9c327a0c6a3e8cc9203fcf68e39",
+      "export_sha256": "ceadf93ae97ffd033284f0a51540940d3337a9c327a0c6a3e8cc9203fcf68e39",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/invalidations.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c95df7752f615d3d7df2735e8efdfc5a5d15a662d77204bc6d4a5296a793b892",
+      "prepared_sha256": "c95df7752f615d3d7df2735e8efdfc5a5d15a662d77204bc6d4a5296a793b892",
+      "export_sha256": "c95df7752f615d3d7df2735e8efdfc5a5d15a662d77204bc6d4a5296a793b892",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/joint_calibration.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3e054800e9894fd32cd410965d0b5886fbef63305616904f4baaa2cfef3dbbc9",
+      "prepared_sha256": "3e054800e9894fd32cd410965d0b5886fbef63305616904f4baaa2cfef3dbbc9",
+      "export_sha256": "3e054800e9894fd32cd410965d0b5886fbef63305616904f4baaa2cfef3dbbc9",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/joint_distribution.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "cee96156389f78a6019f40d16e982718184ea0a7feb36c4f1b1a39a681228179",
+      "prepared_sha256": "cee96156389f78a6019f40d16e982718184ea0a7feb36c4f1b1a39a681228179",
+      "export_sha256": "cee96156389f78a6019f40d16e982718184ea0a7feb36c4f1b1a39a681228179",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/journal.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "a79664b21e907cbb097dd8c0941bcc01163262a9059015bbe2f6cc584efdfa2f",
+      "prepared_sha256": "a79664b21e907cbb097dd8c0941bcc01163262a9059015bbe2f6cc584efdfa2f",
+      "export_sha256": "a79664b21e907cbb097dd8c0941bcc01163262a9059015bbe2f6cc584efdfa2f",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/locking.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "684428889d71cedbe0825a256e40c168b46786ae0e4365e2b1925ba633cdb512",
+      "prepared_sha256": "684428889d71cedbe0825a256e40c168b46786ae0e4365e2b1925ba633cdb512",
+      "export_sha256": "684428889d71cedbe0825a256e40c168b46786ae0e4365e2b1925ba633cdb512",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/models.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "4fc8b750a6a4c507fe0dafadec70ddf137ac26b2445bcc920793a8f43ef2076f",
+      "prepared_sha256": "4fc8b750a6a4c507fe0dafadec70ddf137ac26b2445bcc920793a8f43ef2076f",
+      "export_sha256": "4fc8b750a6a4c507fe0dafadec70ddf137ac26b2445bcc920793a8f43ef2076f",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/outcomes.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "33822807cb932494a92721c063ade5433e082853882e0f96d2d4c7684f5015ad",
+      "prepared_sha256": "33822807cb932494a92721c063ade5433e082853882e0f96d2d4c7684f5015ad",
+      "export_sha256": "33822807cb932494a92721c063ade5433e082853882e0f96d2d4c7684f5015ad",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/pipeline.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "d422713ea19a947d4650a6909e6f1cd70d058905ad546b600e6f907a41df1c0e",
+      "prepared_sha256": "d422713ea19a947d4650a6909e6f1cd70d058905ad546b600e6f907a41df1c0e",
+      "export_sha256": "68bcc5723e3cc51348934ba4e66a361c3f1bb3a0fe975a2baf10fd9aa2d2f459",
+      "export_edits": [
+        "Use the same manifest boundary for original pointer-reader callers.",
+        "Apply shared leaf boundary to forecast publication artifacts."
+      ]
+    },
+    {
+      "path": "scripts/forecast_research/policy_evaluation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "50a9c5cebaed86d41fa5117966c743163e5dfc8c97a4edb5248127a04861242d",
+      "prepared_sha256": "50a9c5cebaed86d41fa5117966c743163e5dfc8c97a4edb5248127a04861242d",
+      "export_sha256": "50a9c5cebaed86d41fa5117966c743163e5dfc8c97a4edb5248127a04861242d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/policy_uncertainty.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "e72b9f5c132e504e5886a4ef00454ab26fb3703ceb08ac52b4ed93f7976f697f",
+      "prepared_sha256": "e72b9f5c132e504e5886a4ef00454ab26fb3703ceb08ac52b4ed93f7976f697f",
+      "export_sha256": "e72b9f5c132e504e5886a4ef00454ab26fb3703ceb08ac52b4ed93f7976f697f",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/priors.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1c58bda5f0b491c6b9b469207b1d09ab034677ad41fe5ca5ef77098fbea5b90a",
+      "prepared_sha256": "1c58bda5f0b491c6b9b469207b1d09ab034677ad41fe5ca5ef77098fbea5b90a",
+      "export_sha256": "1c58bda5f0b491c6b9b469207b1d09ab034677ad41fe5ca5ef77098fbea5b90a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/resources.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "5a0ee6ca5c9b41f5fa3ab46eb77e3b905f1efbd2029563aedd917db45e9fb90c",
+      "prepared_sha256": "5a0ee6ca5c9b41f5fa3ab46eb77e3b905f1efbd2029563aedd917db45e9fb90c",
+      "export_sha256": "5a0ee6ca5c9b41f5fa3ab46eb77e3b905f1efbd2029563aedd917db45e9fb90c",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/scenarios.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "51b3596bc35ad1d131e3f88865726d3dbea4d00f15c306038bcb1ba9e18e1b04",
+      "prepared_sha256": "51b3596bc35ad1d131e3f88865726d3dbea4d00f15c306038bcb1ba9e18e1b04",
+      "export_sha256": "51b3596bc35ad1d131e3f88865726d3dbea4d00f15c306038bcb1ba9e18e1b04",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/scheduler.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "6506c24326f310880d378c052121b989125874ee76f7a64daa8065a3d2577bfb",
+      "prepared_sha256": "6506c24326f310880d378c052121b989125874ee76f7a64daa8065a3d2577bfb",
+      "export_sha256": "6506c24326f310880d378c052121b989125874ee76f7a64daa8065a3d2577bfb",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/season.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "0e196623d920fb782a3ed2b8f8b07cfadb3cc406ccaeaf9a4f50c11efd58b7f0",
+      "prepared_sha256": "0e196623d920fb782a3ed2b8f8b07cfadb3cc406ccaeaf9a4f50c11efd58b7f0",
+      "export_sha256": "0e196623d920fb782a3ed2b8f8b07cfadb3cc406ccaeaf9a4f50c11efd58b7f0",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/season_evaluation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "9319e2c5cd2fdcd68edd2d0e86040945acbc6e70edc1820a19795ae00a70ace4",
+      "prepared_sha256": "9319e2c5cd2fdcd68edd2d0e86040945acbc6e70edc1820a19795ae00a70ace4",
+      "export_sha256": "9319e2c5cd2fdcd68edd2d0e86040945acbc6e70edc1820a19795ae00a70ace4",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/settlement.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c6b6a9c3b718cfcf40a1e51c292f91ba20d790e743d07b8d83ca66791d5726ae",
+      "prepared_sha256": "c6b6a9c3b718cfcf40a1e51c292f91ba20d790e743d07b8d83ca66791d5726ae",
+      "export_sha256": "c6b6a9c3b718cfcf40a1e51c292f91ba20d790e743d07b8d83ca66791d5726ae",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/shadow_work.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "4f7f383eb6e806d1d73eda5e0f212708accb4edfb6c24463a3bf7debd02d3860",
+      "prepared_sha256": "4f7f383eb6e806d1d73eda5e0f212708accb4edfb6c24463a3bf7debd02d3860",
+      "export_sha256": "4f7f383eb6e806d1d73eda5e0f212708accb4edfb6c24463a3bf7debd02d3860",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/simulation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "cc77ff581e360cf6c432e3852b00d564f08eba08c998cdca3387991ac8128fd1",
+      "prepared_sha256": "cc77ff581e360cf6c432e3852b00d564f08eba08c998cdca3387991ac8128fd1",
+      "export_sha256": "cc77ff581e360cf6c432e3852b00d564f08eba08c998cdca3387991ac8128fd1",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/sources.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "6ee25595f6cfbf1fd1d185dbde7cb3d5bfd7c9be75626363ea343d1fa1fe0c3e",
+      "prepared_sha256": "6ee25595f6cfbf1fd1d185dbde7cb3d5bfd7c9be75626363ea343d1fa1fe0c3e",
+      "export_sha256": "6ee25595f6cfbf1fd1d185dbde7cb3d5bfd7c9be75626363ea343d1fa1fe0c3e",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/suggestion_holds.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "4a31f233b0f14670042d648db3f1e39676883a559cd90869968a394d8778ba0c",
+      "prepared_sha256": "4a31f233b0f14670042d648db3f1e39676883a559cd90869968a394d8778ba0c",
+      "export_sha256": "4a31f233b0f14670042d648db3f1e39676883a559cd90869968a394d8778ba0c",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/views.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "841467e9857dd83d1e0ef13c67ffbad3c6e3df866bb14db71fa44750a1082c16",
+      "prepared_sha256": "841467e9857dd83d1e0ef13c67ffbad3c6e3df866bb14db71fa44750a1082c16",
+      "export_sha256": "841467e9857dd83d1e0ef13c67ffbad3c6e3df866bb14db71fa44750a1082c16",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/weather.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "3cee02cb9e4ab573f856fb799a3ec529d185bf99c7a4c0aed64d6ec4241f31e7",
+      "prepared_sha256": "3cee02cb9e4ab573f856fb799a3ec529d185bf99c7a4c0aed64d6ec4241f31e7",
+      "export_sha256": "3cee02cb9e4ab573f856fb799a3ec529d185bf99c7a4c0aed64d6ec4241f31e7",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/workload.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "634949ce9baefaac66a0ae609e221c6be64e7badfcc439f5b9e97edb6fbc0f0c",
+      "prepared_sha256": "634949ce9baefaac66a0ae609e221c6be64e7badfcc439f5b9e97edb6fbc0f0c",
+      "export_sha256": "634949ce9baefaac66a0ae609e221c6be64e7badfcc439f5b9e97edb6fbc0f0c",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_research/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "fab1630f863f9d58bc4fae7480698de1075300b34cb4eb1ad7f561d02c4c48cc",
+      "prepared_sha256": "fab1630f863f9d58bc4fae7480698de1075300b34cb4eb1ad7f561d02c4c48cc",
+      "export_sha256": "fab1630f863f9d58bc4fae7480698de1075300b34cb4eb1ad7f561d02c4c48cc",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/calibration.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "deedc5651519d467c6f1614ed617702ab53d6458798e44200e4a1fa9f505723e",
+      "prepared_sha256": "deedc5651519d467c6f1614ed617702ab53d6458798e44200e4a1fa9f505723e",
+      "export_sha256": "deedc5651519d467c6f1614ed617702ab53d6458798e44200e4a1fa9f505723e",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/distributions.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c9b62547ac5aa52535422b7636d047d647c8958c10043d86582a6c4d22d190bc",
+      "prepared_sha256": "c9b62547ac5aa52535422b7636d047d647c8958c10043d86582a6c4d22d190bc",
+      "export_sha256": "c9b62547ac5aa52535422b7636d047d647c8958c10043d86582a6c4d22d190bc",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/evaluation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "54b10a6d7627073739c4bc192a1edc6999ba55a42cd9f3f385609f304ad64143",
+      "prepared_sha256": "54b10a6d7627073739c4bc192a1edc6999ba55a42cd9f3f385609f304ad64143",
+      "export_sha256": "f7e91a79e1ed30a2afbb08c6941ed31faaf9b17ba0a908caea64d980172939cf",
+      "export_edits": [
+        "Refuse mismatched/broadcast populations and invalid binary support before metric aggregation.",
+        "Shared paired comparison validates both forecast arrays and game grouping before resampling."
+      ]
+    },
+    {
+      "path": "scripts/forecast_v2/event_sources.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "2801e8dfaedeca92ad9e474ba6edb93d60cb8eb823083761f7f3029a1ab1c74d",
+      "prepared_sha256": "2801e8dfaedeca92ad9e474ba6edb93d60cb8eb823083761f7f3029a1ab1c74d",
+      "export_sha256": "2801e8dfaedeca92ad9e474ba6edb93d60cb8eb823083761f7f3029a1ab1c74d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/evidence.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c2320bdb6dcba2d68363e45ce40aca3c901546a9197a997ecce7016320cadca5",
+      "prepared_sha256": "c2320bdb6dcba2d68363e45ce40aca3c901546a9197a997ecce7016320cadca5",
+      "export_sha256": "ae90c6325225a018d9e534215e3e428546c63f50c415da119b3c08930e5f53e0",
+      "export_edits": [
+        "Shared safe artifact helper rejects cross-platform traversal and symlink escape before file hashing.",
+        "Reject manifest symlink before dereferencing.",
+        "Validate leaf and symlink boundary for every immutable artifact."
+      ]
+    },
+    {
+      "path": "scripts/forecast_v2/features.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7c70f43300309eb7de84210066f55c3e28b72a6ac542a6e62179edd678a4dbbe",
+      "prepared_sha256": "7c70f43300309eb7de84210066f55c3e28b72a6ac542a6e62179edd678a4dbbe",
+      "export_sha256": "7c70f43300309eb7de84210066f55c3e28b72a6ac542a6e62179edd678a4dbbe",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/ingestion.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "17e96a0e0a6f2249ec5f321a4123ba117f107091f589117a8ef447ba3880a79c",
+      "prepared_sha256": "17e96a0e0a6f2249ec5f321a4123ba117f107091f589117a8ef447ba3880a79c",
+      "export_sha256": "17e96a0e0a6f2249ec5f321a4123ba117f107091f589117a8ef447ba3880a79c",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/labels.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "6ae574711ffaf660328de1453f41238d08a5f3b98c3624fcad536fac65f07507",
+      "prepared_sha256": "6ae574711ffaf660328de1453f41238d08a5f3b98c3624fcad536fac65f07507",
+      "export_sha256": "6ae574711ffaf660328de1453f41238d08a5f3b98c3624fcad536fac65f07507",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/market_capture.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "756092acc366b2d20031c7265708cd96b9b80a519511d5c1219a304f82d7a9d0",
+      "prepared_sha256": "756092acc366b2d20031c7265708cd96b9b80a519511d5c1219a304f82d7a9d0",
+      "export_sha256": "756092acc366b2d20031c7265708cd96b9b80a519511d5c1219a304f82d7a9d0",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/market_evidence.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": false,
+      "original_sha256": "541609a939de9d079945a2511a33a8272db3997f4f296f36956d6752bca17123",
+      "prepared_sha256": "541609a939de9d079945a2511a33a8272db3997f4f296f36956d6752bca17123",
+      "export_sha256": "541609a939de9d079945a2511a33a8272db3997f4f296f36956d6752bca17123",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/models.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "26d5e05f0ffeff42f5a699cb2c51c6aa39b1500d0d2dc12c2582f31a768f36e6",
+      "prepared_sha256": "26d5e05f0ffeff42f5a699cb2c51c6aa39b1500d0d2dc12c2582f31a768f36e6",
+      "export_sha256": "26d5e05f0ffeff42f5a699cb2c51c6aa39b1500d0d2dc12c2582f31a768f36e6",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/operations.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "7f88d4bb2f7fe7cba7741a8eba9ffc507b01433f096b740c4ac6d976fc1339ca",
+      "prepared_sha256": "7f88d4bb2f7fe7cba7741a8eba9ffc507b01433f096b740c4ac6d976fc1339ca",
+      "export_sha256": "7f88d4bb2f7fe7cba7741a8eba9ffc507b01433f096b740c4ac6d976fc1339ca",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/opportunity.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "942d37d8e2b29014c8c8d10604dc5c51e75ca119851d05d9dd4d774298715edc",
+      "prepared_sha256": "942d37d8e2b29014c8c8d10604dc5c51e75ca119851d05d9dd4d774298715edc",
+      "export_sha256": "942d37d8e2b29014c8c8d10604dc5c51e75ca119851d05d9dd4d774298715edc",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/policies.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "20506d3680a209c0e3f3375643a4ba0706ca24f9d2f6968e68b5ba6cc4c6f21d",
+      "prepared_sha256": "20506d3680a209c0e3f3375643a4ba0706ca24f9d2f6968e68b5ba6cc4c6f21d",
+      "export_sha256": "20506d3680a209c0e3f3375643a4ba0706ca24f9d2f6968e68b5ba6cc4c6f21d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/roles.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "dcbfda6d3b200f49ed4efd1216776644d3336ae1207bc3e98ab5fc18b02b4bc3",
+      "prepared_sha256": "dcbfda6d3b200f49ed4efd1216776644d3336ae1207bc3e98ab5fc18b02b4bc3",
+      "export_sha256": "dcbfda6d3b200f49ed4efd1216776644d3336ae1207bc3e98ab5fc18b02b4bc3",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/season.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "80a0ce6761db7a3248272ca87ea69009f167ae3f2de7ce8df93169132b2a5369",
+      "prepared_sha256": "80a0ce6761db7a3248272ca87ea69009f167ae3f2de7ce8df93169132b2a5369",
+      "export_sha256": "80a0ce6761db7a3248272ca87ea69009f167ae3f2de7ce8df93169132b2a5369",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/selection_evaluation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "51c5681b9d5a285c0c3a44d81cf2883ede6829c2327ddf966ab9cbce955a2b04",
+      "prepared_sha256": "51c5681b9d5a285c0c3a44d81cf2883ede6829c2327ddf966ab9cbce955a2b04",
+      "export_sha256": "51c5681b9d5a285c0c3a44d81cf2883ede6829c2327ddf966ab9cbce955a2b04",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/forecast_v2/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c11225c755942d9908d05498557f986209818fc555def6446300cbc1016195ec",
+      "prepared_sha256": "c11225c755942d9908d05498557f986209818fc555def6446300cbc1016195ec",
+      "export_sha256": "c11225c755942d9908d05498557f986209818fc555def6446300cbc1016195ec",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/bridge.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "d6221275eed9757e497e9f823ca4fcd990f377b7d11cd1d92055e59dcb958171",
+      "prepared_sha256": "d6221275eed9757e497e9f823ca4fcd990f377b7d11cd1d92055e59dcb958171",
+      "export_sha256": "d6221275eed9757e497e9f823ca4fcd990f377b7d11cd1d92055e59dcb958171",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/contract_payoffs.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1fdee1736d0f1842bd2019c44bd1c20f5d7ea1ff73c0509c1e233a94b061463a",
+      "prepared_sha256": "1fdee1736d0f1842bd2019c44bd1c20f5d7ea1ff73c0509c1e233a94b061463a",
+      "export_sha256": "1fdee1736d0f1842bd2019c44bd1c20f5d7ea1ff73c0509c1e233a94b061463a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/contract_reviews.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "43cd92dc2846a3b4d48c0e8ab617edd87bc0edae2238d8d9601c6b5b6e723f14",
+      "prepared_sha256": "43cd92dc2846a3b4d48c0e8ab617edd87bc0edae2238d8d9601c6b5b6e723f14",
+      "export_sha256": "43cd92dc2846a3b4d48c0e8ab617edd87bc0edae2238d8d9601c6b5b6e723f14",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/contract_validation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ce220929e2bf6b13c204c5c8dae92c843687b326bb8231fed0c4ea2d3570be3a",
+      "prepared_sha256": "ce220929e2bf6b13c204c5c8dae92c843687b326bb8231fed0c4ea2d3570be3a",
+      "export_sha256": "ce220929e2bf6b13c204c5c8dae92c843687b326bb8231fed0c4ea2d3570be3a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/features.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ba38ac040ad5e277486bc2fc79260b7783201f34812ccec6c70addea1baa82bc",
+      "prepared_sha256": "ba38ac040ad5e277486bc2fc79260b7783201f34812ccec6c70addea1baa82bc",
+      "export_sha256": "ba38ac040ad5e277486bc2fc79260b7783201f34812ccec6c70addea1baa82bc",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/journal.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "68870ece94f4b7fc7af7d2d9e7dbb4d419b2c3ee1810a9f9b04689c4f153af4e",
+      "prepared_sha256": "68870ece94f4b7fc7af7d2d9e7dbb4d419b2c3ee1810a9f9b04689c4f153af4e",
+      "export_sha256": "68870ece94f4b7fc7af7d2d9e7dbb4d419b2c3ee1810a9f9b04689c4f153af4e",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/kalshi_helpers.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ed61b61f7102da25a1fa3c9ee4babc1a9f08a3ecbacf11b96f83d9fe5a96bbfd",
+      "prepared_sha256": "ed61b61f7102da25a1fa3c9ee4babc1a9f08a3ecbacf11b96f83d9fe5a96bbfd",
+      "export_sha256": "ed61b61f7102da25a1fa3c9ee4babc1a9f08a3ecbacf11b96f83d9fe5a96bbfd",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/markets.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "eba5975ca5db91d8d0b078538860f1f3741ff678ef891cfdc1de1af87d30dac1",
+      "prepared_sha256": "eba5975ca5db91d8d0b078538860f1f3741ff678ef891cfdc1de1af87d30dac1",
+      "export_sha256": "eba5975ca5db91d8d0b078538860f1f3741ff678ef891cfdc1de1af87d30dac1",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/models.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ca7c9bab3037ddd0c5cb7ddfcc3f5fced2f23edf0e3f2c6d5b7091767181b43a",
+      "prepared_sha256": "ca7c9bab3037ddd0c5cb7ddfcc3f5fced2f23edf0e3f2c6d5b7091767181b43a",
+      "export_sha256": "ca7c9bab3037ddd0c5cb7ddfcc3f5fced2f23edf0e3f2c6d5b7091767181b43a",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/operations.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "62e6b00afd4582bc5d7c0a69fabdc9a9e97645885c1405dbae4650cfc4fbd7cf",
+      "prepared_sha256": "62e6b00afd4582bc5d7c0a69fabdc9a9e97645885c1405dbae4650cfc4fbd7cf",
+      "export_sha256": "62e6b00afd4582bc5d7c0a69fabdc9a9e97645885c1405dbae4650cfc4fbd7cf",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/policy_evaluation.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "f90c5413667c5980d82412ddc9a0cf2ecbb70d6252c4539f33e12761b71aa0a7",
+      "prepared_sha256": "f90c5413667c5980d82412ddc9a0cf2ecbb70d6252c4539f33e12761b71aa0a7",
+      "export_sha256": "f90c5413667c5980d82412ddc9a0cf2ecbb70d6252c4539f33e12761b71aa0a7",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/quarterbacks.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "1534f4caed03bf14a6f3ee8f916d6a8f75915e6f3d8c5559d2278009b7977c07",
+      "prepared_sha256": "1534f4caed03bf14a6f3ee8f916d6a8f75915e6f3d8c5559d2278009b7977c07",
+      "export_sha256": "1534f4caed03bf14a6f3ee8f916d6a8f75915e6f3d8c5559d2278009b7977c07",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/score_distribution.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "d79d35a9460331b6db1ed28c6d6d63112cd16567a0b3521738bb791bf2938ac5",
+      "prepared_sha256": "d79d35a9460331b6db1ed28c6d6d63112cd16567a0b3521738bb791bf2938ac5",
+      "export_sha256": "d79d35a9460331b6db1ed28c6d6d63112cd16567a0b3521738bb791bf2938ac5",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/season.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "ddff548bb4f41b957468de7268bc285d221de289db106eddfd39b3ba2975017d",
+      "prepared_sha256": "ddff548bb4f41b957468de7268bc285d221de289db106eddfd39b3ba2975017d",
+      "export_sha256": "ddff548bb4f41b957468de7268bc285d221de289db106eddfd39b3ba2975017d",
+      "export_edits": []
+    },
+    {
+      "path": "scripts/game_research/store.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "20fd14894e0db6cdec7a107eb77194d548a38b8fe106a9a3b88fa65ba3a55c28",
+      "prepared_sha256": "20fd14894e0db6cdec7a107eb77194d548a38b8fe106a9a3b88fa65ba3a55c28",
+      "export_sha256": "58f6f0bcddb20a34189a72b64e46cd3847a01f2e2430ed65264c16cc4e3facc0",
+      "export_edits": [
+        "Use the same manifest boundary for original pointer-reader callers.",
+        "Apply shared leaf boundary to game publication artifacts.",
+        "Check publication root before inspecting an artifact named by an untrusted pointer."
+      ]
+    },
+    {
+      "path": "scripts/game_research/__init__.py",
+      "source_root": "canonical",
+      "source_head": "333c6107fadf14904f99c83eb4151f99103a82f3",
+      "source_was_tracked": true,
+      "original_sha256": "c77810067e36dde984d39b8556ffcdf93e7471cd8329622f5614412585751e05",
+      "prepared_sha256": "c77810067e36dde984d39b8556ffcdf93e7471cd8329622f5614412585751e05",
+      "export_sha256": "c77810067e36dde984d39b8556ffcdf93e7471cd8329622f5614412585751e05",
+      "export_edits": []
+    }
+  ],
+  "authored_for_export": [
+    "demo.py",
+    "check.py",
+    "requirements-demo.txt",
+    ".gitignore",
+    "README.md",
+    "LICENSES.md",
+    "VALIDATION.md",
+    "PROVENANCE.json"
+  ],
+  "excluded": "Private runtime/data/configuration/receipts/automation, installed tools and alternate/historical source copies. Private audit preserves every prepared disposition.",
+  "license_notice": "Owner-authorized proprietary/all-rights-reserved notice; no open-source grant or authorship claim invented.",
+  "runtime_verification": {
+    "date": "2026-12-13",
+    "status": "PASS_WITH_SYMLINK_SKIP",
+    "named_checks": 30,
+    "disabled_entrypoints": 54,
+    "python_files": 197,
+    "final_python_hashes_match_tested_files": true,
+    "subsequent_changes": "Documentation, provenance and license notice only",
+    "python_version": "3.14.6",
+    "numpy_version": "2.5.2",
+    "pandas_version": "3.0.5"
+  }
+}

@@ -1,0 +1,5 @@
+# Optional deps for local research GUIs.
+# Native desktop (default): PySide6 — no browser port.
+# Legacy Streamlit (optional): still used by ops/run_research_gui.ps1
+PySide6==6.11.2
+streamlit>=1.32
