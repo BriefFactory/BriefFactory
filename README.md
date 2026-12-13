@@ -58,3 +58,5 @@ verified trading income, production scale or independent security audits.
 [Auto Site compiler](projects/auto-site-compiler) is an older-project core export with deterministic recipe/schema and operator-policy checks. It excludes the private operator UI, client facts, client media, database dumps and hosting state. It is separate from the recent-project résumé.
 
 [Child-safety policy simulation](projects/child-safety-simulation) is an older-project offline extract for consent/timing rules, malformed credential handling and bounded PDF generation. It does not monitor children, detect emergencies or send messages; the private service is excluded. It is outside the recent-project résumé.
+
+[Kalshi comparison display](projects/kalshi-perp-display) adds display normalization and checks for malformed nested candle/margin inputs. Its scope is display and input validation; the included research functions have no strategy, payoff, ledger, replay or GUI qualification.
